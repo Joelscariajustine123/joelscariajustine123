@@ -15,8 +15,8 @@
 <a href="mailto:joelscaria2020@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://veinbit.com">
-  <img src="https://img.shields.io/badge/Veinbit-Website-2C5364?style=for-the-badge" alt="Veinbit website"/>
+<a href="https://joelscariajustine.com">
+  <img src="https://img.shields.io/badge/Portfolio-joelscariajustine.com-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"/>
 </a>
 <img src="https://komarev.com/ghpvc/?username=Joelscariajustine123&label=Profile+Views&style=for-the-badge&color=203A43" alt="Profile views"/>
 
@@ -257,7 +257,7 @@ AI automation, OCR-based applications, image processing and chatbot integrations
   <a href="https://github.com/Joelscariajustine123"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/joel-scaria-justine-202191203/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
   <a href="mailto:joelscaria2020@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://veinbit.com"><img src="https://img.shields.io/badge/Veinbit-Website-2C5364?style=for-the-badge" alt="Veinbit website"/></a>
+  <a href="https://joelscariajustine.com"><img src="https://img.shields.io/badge/Portfolio-joelscariajustine.com-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"/></a>
 </p>
 
 <div align="center">
